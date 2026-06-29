@@ -196,22 +196,10 @@ Your webhook should:
   "transactionStatus": "COMPLETE",
   "transactionReport": "COMPLETE",
   "currency": "USD",
-  "amount": {
-    "value": 10,
-    "currency": "USD"
-  },
-  "grossAmount": {
-    "value": 10,
-    "currency": "USD"
-  },
-  "fee": {
-    "value": 0,
-    "currency": "USD"
-  },
-  "netAmount": {
-    "value": 10,
-    "currency": "USD"
-  },
+  "amount": 10,
+  "grossAmount": 10,
+  "fee": 0,
+  "netAmount": 10,
   "secureId": "9af0b6c6d5a24f62a2f1cdb78c3a1001",
   "externalId": "merchant-card-order-10001"
 }
@@ -224,22 +212,10 @@ Your webhook should:
   "transactionStatus": "FAILED",
   "transactionReport": "Payment failed",
   "currency": "USD",
-  "amount": {
-    "value": 10,
-    "currency": "USD"
-  },
-  "grossAmount": {
-    "value": 10,
-    "currency": "USD"
-  },
-  "fee": {
-    "value": 0,
-    "currency": "USD"
-  },
-  "netAmount": {
-    "value": 10,
-    "currency": "USD"
-  },
+  "amount": 10,
+  "grossAmount": 10,
+  "fee": 0,
+  "netAmount": 10,
   "secureId": "9af0b6c6d5a24f62a2f1cdb78c3a1001",
   "externalId": "merchant-card-order-10001"
 }
